@@ -1,0 +1,48 @@
+scn SpellHotkeysScript
+
+ref spell1
+ref spell2
+ref spell3
+ref spell4
+ref spell5
+
+begin GameMode
+    ; 1 key
+    if (GetKeyPress 2)
+        if (spell1 != 0)
+            Player.Cast spell1
+        endif
+    endif
+
+    ; 2 key
+    if (GetKeyPress 3)
+        if (spell2 != 0)
+            Player.Cast spell2
+        endif
+    endif
+
+    ; 3 key
+    if (GetKeyPress 4)
+        if (spell3 != 0)
+            Player.Cast spell3
+        endif
+    endif
+
+    ; 4 key
+    if (GetKeyPress 5)
+        if (spell4 != 0)
+            Player.Cast spell4
+        endif
+    endif
+
+    ; 5 key
+    if (GetKeyPress 6)
+        if (spell5 != 0)
+            Player.Cast spell5
+        endif
+    endif
+end
+
+begin Function { SetSpellSlot }
+    ; Assign spell to slot
+end
